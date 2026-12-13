@@ -121,7 +121,7 @@ func DateOf(rule string, year int) (time.Time, error) {
 	}
 	if rule[5] == 'L' {
 		last := time.Date(year, time.Month(month)+1, 0, 0, 0, 0, 0, time.UTC)
-		return last.AddDate(0, 0, -((int(last.Weekday())-int(wd)+7)%7)), nil
+		return last.AddDate(0, 0, -((int(last.Weekday()) - int(wd) + 7) % 7)), nil
 	}
 	n := int(rule[5] - '0')
 	if n < 1 || n > 4 {
