@@ -1,0 +1,57 @@
+context:
+  name: lietuvos-sventes
+  version: "1.0.0"
+  python_min: "3.9"
+
+package:
+  name: ${{ name|lower }}
+  version: ${{ version }}
+
+source:
+  path: ../../python
+
+build:
+  number: 0
+  noarch: python
+  script: python -m pip install . -vv --no-deps --no-build-isolation
+  python:
+    entry_points:
+      - lietuvos-sventes = lietuvos_sventes.cli:main
+
+requirements:
+  host:
+    - python ${{ python_min }}.*
+    - pip
+    - setuptools >=77
+  run:
+    - python >=${{ python_min }}
+
+tests:
+  - python:
+      imports:
+        - lietuvos_sventes
+      pip_check: true
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
+  - script:
+      - lietuvos-sventes --version
+      - lietuvos-sventes 2027
+
+about:
+  homepage: https://dovanasuvardu.lt/lietuvos-sventes/
+  summary: 'Lithuanian public holidays, memorial days and moveable feasts: Python library and CLI'
+  description: |
+    Lietuvos švenčių (nedarbo) dienos, atmintinos dienos ir kilnojamos šventės su datomis bet kuriems metams.
+    Lithuanian public holidays (Labour Code, Article 123), the 101 memorial days and moveable feasts with
+    their dates for any year and working day checks. Code MIT, data CC BY-SA 4.0.
+  license: MIT AND CC-BY-SA-4.0
+  license_file:
+    - LICENSE
+    - DATA_LICENSE
+  documentation: https://dovanasuvardu.lt/lietuvos-sventes/
+  repository: https://github.com/ello-lithuania/lietuvos-sventes
+
+extra:
+  recipe-maintainers:
+    - ello-lithuania

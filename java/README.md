@@ -37,7 +37,7 @@ Each day has a rule: `MM-DD` is a fixed date, `E+N` / `E-N` is N days after / be
 `MM-XXn` is the n-th weekday of a month (`XX` = `MO`…`SU`, `n` = 1–4 or `L` for the last one): `05-SU1` is
 Mother's Day, the first Sunday of May. A day falling on a weekend is not moved to Monday in Lithuania.
 
-Libraries for other languages (Go, Rust, Java, D, Prolog): https://github.com/ello-lithuania/lietuvos-sventes
+Libraries for other languages (Go, Rust, Java, D, Prolog, Haxe, Clojure, Python, Chef): https://github.com/ello-lithuania/lietuvos-sventes
 
 ## Licence
 

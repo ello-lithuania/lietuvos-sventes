@@ -1,0 +1,19 @@
+{
+	"name": "lietuvos-sventes",
+	"url": "https://dovanasuvardu.lt/lietuvos-sventes/",
+	"license": "MIT",
+	"tags": [
+		"lithuania",
+		"holidays",
+		"calendar",
+		"cross"
+	],
+	"description": "Lithuanian public holidays (nedarbo dienos), memorial days and moveable feasts: dates for any year, working day checks. No dependencies.",
+	"version": "1.0.0",
+	"classPath": "src/",
+	"releasenote": "First version.",
+	"contributors": [
+		"dovanosuvardu"
+	],
+	"dependencies": {}
+}

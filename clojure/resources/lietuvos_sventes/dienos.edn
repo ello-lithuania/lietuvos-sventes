@@ -1,0 +1,251 @@
+;; https://dovanasuvardu.lt/lietuvos-sventes/ – CC BY-SA 4.0
+[
+{:id "naujuju-metu-diena" :type :svente :day-off true :rule "01-01"
+  :name "Naujųjų metų diena" :name-en "New Year's Day" :legal-act "Darbo kodekso 123 str. 1 d. 1 p."}
+{:id "lietuvos-valstybes-atkurimo-diena" :type :svente :day-off true :rule "02-16"
+  :name "Lietuvos valstybės atkūrimo diena" :name-en "Day of Restoration of the State of Lithuania" :legal-act "Darbo kodekso 123 str. 1 d. 2 p."}
+{:id "lietuvos-nepriklausomybes-atkurimo-diena" :type :svente :day-off true :rule "03-11"
+  :name "Lietuvos nepriklausomybės atkūrimo diena" :name-en "Day of Restoration of Independence of Lithuania" :legal-act "Darbo kodekso 123 str. 1 d. 3 p."}
+{:id "velykos" :type :svente :day-off true :rule "E+0"
+  :name "Velykos (pirmoji diena)" :name-en "Easter Sunday" :legal-act "Darbo kodekso 123 str. 1 d. 4 p."}
+{:id "antroji-velyku-diena" :type :svente :day-off true :rule "E+1"
+  :name "Antroji Velykų diena" :name-en "Easter Monday" :legal-act "Darbo kodekso 123 str. 1 d. 4 p."}
+{:id "tarptautine-darbo-diena" :type :svente :day-off true :rule "05-01"
+  :name "Tarptautinė darbo diena" :name-en "International Workers' Day" :legal-act "Darbo kodekso 123 str. 1 d. 5 p."}
+{:id "motinos-diena" :type :svente :day-off true :rule "05-SU1"
+  :name "Motinos diena" :name-en "Mother's Day" :legal-act "Darbo kodekso 123 str. 1 d. 6 p."}
+{:id "tevo-diena" :type :svente :day-off true :rule "06-SU1"
+  :name "Tėvo diena" :name-en "Father's Day" :legal-act "Darbo kodekso 123 str. 1 d. 7 p."}
+{:id "rasos-ir-joniniu-diena" :type :svente :day-off true :rule "06-24"
+  :name "Rasos ir Joninių diena" :name-en "St. John's Day (Midsummer)" :legal-act "Darbo kodekso 123 str. 1 d. 8 p."}
+{:id "valstybes-ir-tautiskos-giesmes-diena" :type :svente :day-off true :rule "07-06"
+  :name "Valstybės (Lietuvos karaliaus Mindaugo karūnavimo) ir Tautiškos giesmės diena" :name-en "Statehood Day (Coronation of King Mindaugas)" :legal-act "Darbo kodekso 123 str. 1 d. 9 p."}
+{:id "zoline" :type :svente :day-off true :rule "08-15"
+  :name "Žolinė (Švč. Mergelės Marijos ėmimo į dangų diena)" :name-en "Assumption Day" :legal-act "Darbo kodekso 123 str. 1 d. 10 p."}
+{:id "visu-sventuju-diena" :type :svente :day-off true :rule "11-01"
+  :name "Visų Šventųjų diena" :name-en "All Saints' Day" :legal-act "Darbo kodekso 123 str. 1 d. 11 p."}
+{:id "mirusiuju-atminimo-diena" :type :svente :day-off true :rule "11-02"
+  :name "Mirusiųjų atminimo (Vėlinių) diena" :name-en "All Souls' Day" :legal-act "Darbo kodekso 123 str. 1 d. 12 p."}
+{:id "kuciu-diena" :type :svente :day-off true :rule "12-24"
+  :name "Kūčių diena" :name-en "Christmas Eve" :legal-act "Darbo kodekso 123 str. 1 d. 13 p."}
+{:id "kaledos" :type :svente :day-off true :rule "12-25"
+  :name "Kalėdos (pirmoji diena)" :name-en "Christmas Day" :legal-act "Darbo kodekso 123 str. 1 d. 14 p."}
+{:id "antroji-kaledu-diena" :type :svente :day-off true :rule "12-26"
+  :name "Antroji Kalėdų diena" :name-en "Second Day of Christmas" :legal-act "Darbo kodekso 123 str. 1 d. 14 p."}
+{:id "lietuvos-veliavos-diena" :type :atmintina :day-off false :rule "01-01"
+  :name "Lietuvos vėliavos diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 1 p."}
+{:id "pasauline-brailio-rasto-diena" :type :atmintina :day-off false :rule "01-04"
+  :name "Pasaulinė Brailio rašto diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 2 p."}
+{:id "laisves-gyneju-diena" :type :atmintina :day-off false :rule "01-13"
+  :name "Laisvės gynėjų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 3 p."}
+{:id "klaipedos-krasto-diena" :type :atmintina :day-off false :rule "01-15"
+  :name "Klaipėdos krašto diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 4 p."}
+{:id "1863-1864-m-sukilimo-pries-okupacine-rusijos" :type :atmintina :day-off false :rule "01-22"
+  :name "1863–1864 m. sukilimo prieš okupacinę Rusijos imperijos valdžią pradžios diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 5 p."}
+{:id "vilniaus-pagarsinimo-diena-lietuvos-samarieciu-bendrijos-diena" :type :atmintina :day-off false :rule "01-25"
+  :name "Vilniaus pagarsinimo diena, Lietuvos samariečių bendrijos diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 6 p."}
+{:id "baltijos-saliu-energetines-nepriklausomybes-diena" :type :atmintina :day-off false :rule "02-09"
+  :name "Baltijos šalių energetinės nepriklausomybės diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 7 p."}
+{:id "pasauline-ligoniu-diena-bausmiu-vykdymo-sistemos-pareigunu" :type :atmintina :day-off false :rule "02-11"
+  :name "Pasaulinė ligonių diena, Bausmių vykdymo sistemos pareigūnų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 8 p."}
+{:id "nacionaline-emancipacijos-diena" :type :atmintina :day-off false :rule "02-17"
+  :name "Nacionalinė emancipacijos diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 9 p."}
+{:id "pasauline-nevyriausybiniu-organizaciju-diena" :type :atmintina :day-off false :rule "02-27"
+  :name "Pasaulinė nevyriausybinių organizacijų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 10 p."}
+{:id "tarptautine-zmoniu-su-negalia-vezimelio-diena" :type :atmintina :day-off false :rule "03-01"
+  :name "Tarptautinė žmonių su negalia vežimėlio diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 11 p."}
+{:id "lietuvos-globejo-sv-kazimiero-diena" :type :atmintina :day-off false :rule "03-04"
+  :name "Lietuvos globėjo šv. Kazimiero diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 12 p."}
+{:id "tarptautine-moteru-solidarumo-diena" :type :atmintina :day-off false :rule "03-08"
+  :name "Tarptautinė moterų solidarumo diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 13 p."}
+{:id "lietuvos-vardo-diena" :type :atmintina :day-off false :rule "03-09"
+  :name "Lietuvos vardo diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 14 p."}
+{:id "europos-kovos-su-smurtu-pries-gydytojus-ir" :type :atmintina :day-off false :rule "03-12"
+  :name "Europos kovos su smurtu prieš gydytojus ir asmens sveikatos priežiūros specialistus diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 15 p."}
+{:id "lietuvos-zydu-gelbetoju-diena-pasauline-vartotoju-teisiu" :type :atmintina :day-off false :rule "03-15"
+  :name "Lietuvos žydų gelbėtojų diena, Pasaulinė vartotojų teisių diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 16 p."}
+{:id "zemes-diena" :type :atmintina :day-off false :rule "03-20"
+  :name "Žemės diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 17 p."}
+{:id "socialinio-draudimo-diena" :type :atmintina :day-off false :rule "03-23"
+  :name "Socialinio draudimo diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 18 p."}
+{:id "tarptautine-teatro-diena" :type :atmintina :day-off false :rule "03-27"
+  :name "Tarptautinė teatro diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 19 p."}
+{:id "lietuvos-istojimo-i-nato-diena" :type :atmintina :day-off false :rule "03-29"
+  :name "Lietuvos įstojimo į NATO diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 20 p."}
+{:id "prokuraturos-diena" :type :atmintina :day-off false :rule "03-30"
+  :name "Prokuratūros diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 21 p."}
+{:id "pasauline-autizmo-supratimo-diena" :type :atmintina :day-off false :rule "04-02"
+  :name "Pasaulinė autizmo supratimo diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 22 p."}
+{:id "saugaus-eismo-diena" :type :atmintina :day-off false :rule "04-06"
+  :name "Saugaus eismo diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 23 p."}
+{:id "pasauline-sveikatos-diena" :type :atmintina :day-off false :rule "04-07"
+  :name "Pasaulinė sveikatos diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 24 p."}
+{:id "pasauline-meno-diena" :type :atmintina :day-off false :rule "04-15"
+  :name "Pasaulinė meno diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 25 p."}
+{:id "lietuvos-energetiku-diena" :type :atmintina :day-off false :rule "04-17"
+  :name "Lietuvos energetikų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 26 p."}
+{:id "pasauline-intelektines-nuosavybes-diena" :type :atmintina :day-off false :rule "04-26"
+  :name "Pasaulinė intelektinės nuosavybės diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 27 p."}
+{:id "medicinos-darbuotoju-diena" :type :atmintina :day-off false :rule "04-27"
+  :name "Medicinos darbuotojų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 28 p."}
+{:id "pasauline-darbuotoju-saugos-ir-sveikatos-diena" :type :atmintina :day-off false :rule "04-28"
+  :name "Pasaulinė darbuotojų saugos ir sveikatos diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 29 p."}
+{:id "tarptautine-veterinarijos-diena" :type :atmintina :day-off false :rule "04-SAL"
+  :name "Tarptautinė veterinarijos diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 30 p."}
+{:id "pasauline-gyvybes-diena-geologu-diena" :type :atmintina :day-off false :rule "04-SUL"
+  :name "Pasaulinė gyvybės diena, Geologų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 31 p."}
+{:id "lietuvos-istojimo-i-europos-sajunga-diena" :type :atmintina :day-off false :rule "05-01"
+  :name "Lietuvos įstojimo į Europos Sąjungą diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 32 p."}
+{:id "pasauline-mamu-psichikos-sveikatos-diena" :type :atmintina :day-off false :rule "05-WE1"
+  :name "Pasaulinė mamų psichikos sveikatos diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 33 p."}
+{:id "1791-m-pirmosios-rasytines-konstitucijos-europoje-diena" :type :atmintina :day-off false :rule "05-03"
+  :name "1791 m. pirmosios rašytinės Konstitucijos Europoje diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 34 p."}
+{:id "ugniagesiu-globejo-sv-florijono-diena" :type :atmintina :day-off false :rule "05-04"
+  :name "Ugniagesių globėjo šv. Florijono diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 35 p."}
+{:id "europos-zmoniu-su-negalia-savarankisko-gyvenimo-diena" :type :atmintina :day-off false :rule "05-05"
+  :name "Europos žmonių su negalia savarankiško gyvenimo diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 36 p."}
+{:id "spaudos-atgavimo-kalbos-ir-knygos-diena" :type :atmintina :day-off false :rule "05-07"
+  :name "Spaudos atgavimo, kalbos ir knygos diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 37 p."}
+{:id "antrojo-pasaulinio-karo-auku-atminimo-diena" :type :atmintina :day-off false :rule "05-08"
+  :name "Antrojo pasaulinio karo aukų atminimo diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 38 p."}
+{:id "europos-diena" :type :atmintina :day-off false :rule "05-09"
+  :name "Europos diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 39 p."}
+{:id "pagarbos-mokesciu-moketojams-diena" :type :atmintina :day-off false :rule "05-11"
+  :name "Pagarbos mokesčių mokėtojams diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 40 p."}
+{:id "pilietinio-pasipriesinimo-diena-jaunimo-darbuotoju-diena" :type :atmintina :day-off false :rule "05-14"
+  :name "Pilietinio pasipriešinimo diena, Jaunimo darbuotojų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 41 p."}
+{:id "steigiamojo-seimo-susirinkimo-diena-respublikos-diena-tarptautine" :type :atmintina :day-off false :rule "05-15"
+  :name "Steigiamojo Seimo susirinkimo diena, Respublikos diena, Tarptautinė šeimos diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 42 p."}
+{:id "pasauline-informacines-visuomenes-diena" :type :atmintina :day-off false :rule "05-17"
+  :name "Pasaulinė informacinės visuomenės diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 43 p."}
+{:id "lietuvos-tautiniu-bendriju-diena" :type :atmintina :day-off false :rule "05-21"
+  :name "Lietuvos tautinių bendrijų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 44 p."}
+{:id "vaiko-diena" :type :atmintina :day-off false :rule "05-FR3"
+  :name "Vaiko diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 45 p."}
+{:id "partizanu-pagerbimo-kariuomenes-ir-visuomenes-vienybes-diena" :type :atmintina :day-off false :rule "05-SU3"
+  :name "Partizanų pagerbimo, kariuomenės ir visuomenės vienybės diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 46 p."}
+{:id "tarptautine-dingusiu-vaiku-diena" :type :atmintina :day-off false :rule "05-25"
+  :name "Tarptautinė dingusių vaikų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 47 p."}
+{:id "sajudzio-diena" :type :atmintina :day-off false :rule "06-03"
+  :name "Sąjūdžio diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 48 p."}
+{:id "lietuvos-oreiviu-diena" :type :atmintina :day-off false :rule "06-11"
+  :name "Lietuvos oreivių diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 49 p."}
+{:id "gedulo-ir-vilties-diena-palaimintojo-arkivyskupo-teofiliaus" :type :atmintina :day-off false :rule "06-14"
+  :name "Gedulo ir vilties diena, Palaimintojo arkivyskupo Teofiliaus Matulionio diena, Pasaulinė kraujo donorų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 50 p."}
+{:id "okupacijos-ir-genocido-diena" :type :atmintina :day-off false :rule "06-15"
+  :name "Okupacijos ir genocido diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 51 p."}
+{:id "birzelio-sukilimo-diena-tarptautine-valstybes-tarnautoju-diena" :type :atmintina :day-off false :rule "06-23"
+  :name "Birželio sukilimo diena, Tarptautinė valstybės tarnautojų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 52 p."}
+{:id "giminiu-diena" :type :atmintina :day-off false :rule "07-SA1"
+  :name "Giminių diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 53 p."}
+{:id "globeju-diena" :type :atmintina :day-off false :rule "07-SU1"
+  :name "Globėjų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 54 p."}
+{:id "durbes-musio-diena" :type :atmintina :day-off false :rule "07-13"
+  :name "Durbės mūšio diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 55 p."}
+{:id "zalgirio-musio-diena" :type :atmintina :day-off false :rule "07-15"
+  :name "Žalgirio mūšio diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 56 p."}
+{:id "agronomu-diena" :type :atmintina :day-off false :rule "07-16"
+  :name "Agronomų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 57 p."}
+{:id "pasaulio-lietuviu-vienybes-diena" :type :atmintina :day-off false :rule "07-17"
+  :name "Pasaulio lietuvių vienybės diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 58 p."}
+{:id "juros-diena-zveju-diena" :type :atmintina :day-off false :rule "07-SUL"
+  :name "Jūros diena, Žvejų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 59 p."}
+{:id "medininku-zudyniu-diena" :type :atmintina :day-off false :rule "07-31"
+  :name "Medininkų žudynių diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 60 p."}
+{:id "romu-genocido-atminimo-diena" :type :atmintina :day-off false :rule "08-02"
+  :name "Romų genocido atminimo diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 61 p."}
+{:id "bitininku-diena" :type :atmintina :day-off false :rule "08-SA1"
+  :name "Bitininkų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 62 p."}
+{:id "lituanistines-mokyklos-diena" :type :atmintina :day-off false :rule "08-10"
+  :name "Lituanistinės mokyklos diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 63 p."}
+{:id "tarptautine-jaunimo-diena" :type :atmintina :day-off false :rule "08-12"
+  :name "Tarptautinė jaunimo diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 64 p."}
+{:id "europos-diena-stalinizmo-ir-nacizmo-aukoms-atminti" :type :atmintina :day-off false :rule "08-23"
+  :name "Europos diena stalinizmo ir nacizmo aukoms atminti, Baltijos kelio diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 65 p."}
+{:id "laisves-diena" :type :atmintina :day-off false :rule "08-31"
+  :name "Laisvės diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 66 p."}
+{:id "mokslo-ir-ziniu-diena" :type :atmintina :day-off false :rule "09-01"
+  :name "Mokslo ir žinių diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 67 p."}
+{:id "seneliu-diena" :type :atmintina :day-off false :rule "09-SU1"
+  :name "Senelių diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 68 p."}
+{:id "siline-vytauto-didziojo-karunavimo-diena-padekos-uz" :type :atmintina :day-off false :rule "09-08"
+  :name "Šilinė (Švč. Mergelės Marijos gimimo diena), Vytauto Didžiojo karūnavimo diena, Padėkos už Lietuvos nepriklausomybės ir laisvės apgynimą diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 69 p."}
+{:id "vilko-vaiku-atminimo-diena" :type :atmintina :day-off false :rule "09-14"
+  :name "Vilko vaikų atminimo diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 70 p."}
+{:id "statybininku-diena" :type :atmintina :day-off false :rule "09-SA2"
+  :name "Statybininkų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 71 p."}
+{:id "miskininku-diena" :type :atmintina :day-off false :rule "09-SA3"
+  :name "Miškininkų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 72 p."}
+{:id "baltu-vienybes-diena-kulturos-diena" :type :atmintina :day-off false :rule "09-22"
+  :name "Baltų vienybės diena, Kultūros diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 73 p."}
+{:id "lietuvos-zydu-genocido-atminimo-diena-tarptautine-gestu" :type :atmintina :day-off false :rule "09-23"
+  :name "Lietuvos žydų genocido atminimo diena, Tarptautinė gestų kalbų diena, Ekologijos diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 74 p."}
+{:id "lietuvos-socialiniu-darbuotoju-diena" :type :atmintina :day-off false :rule "09-27"
+  :name "Lietuvos socialinių darbuotojų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 75 p."}
+{:id "tuskulenu-auku-atminimo-diena" :type :atmintina :day-off false :rule "09-28"
+  :name "Tuskulėnų aukų atminimo diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 76 p."}
+{:id "tarptautine-pagyvenusiu-zmoniu-diena-besimokanciu-senjoru-diena" :type :atmintina :day-off false :rule "10-01"
+  :name "Tarptautinė pagyvenusių žmonių diena, Besimokančių senjorų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 77 p."}
+{:id "pasauline-gyvunijos-diena-sv-pranciskaus-asyziecio-gyvunu" :type :atmintina :day-off false :rule "10-04"
+  :name "Pasaulinė gyvūnijos diena, Šv. Pranciškaus Asyžiečio, gyvūnų globėjo, diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 78 p."}
+{:id "kuno-kulturos-ir-sporto-diena" :type :atmintina :day-off false :rule "10-SA1"
+  :name "Kūno kultūros ir sporto diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 79 p."}
+{:id "tarptautine-mokytoju-diena" :type :atmintina :day-off false :rule "10-05"
+  :name "Tarptautinė mokytojų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 80 p."}
+{:id "vietos-savivaldos-diena-pasauline-psichikos-sveikatos-diena" :type :atmintina :day-off false :rule "10-10"
+  :name "Vietos savivaldos diena, Pasaulinė psichikos sveikatos diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 81 p."}
+{:id "derliaus-diena" :type :atmintina :day-off false :rule "10-SA2"
+  :name "Derliaus diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 82 p."}
+{:id "pasauline-baltosios-lazdeles-diena" :type :atmintina :day-off false :rule "10-15"
+  :name "Pasaulinė baltosios lazdelės diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 83 p."}
+{:id "mazosios-lietuvos-gyventoju-genocido-diena" :type :atmintina :day-off false :rule "10-16"
+  :name "Mažosios Lietuvos gyventojų genocido diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 84 p."}
+{:id "1791-m-abieju-tautu-tarpusavio-izado-paskelbimo" :type :atmintina :day-off false :rule "10-20"
+  :name "1791 m. Abiejų Tautų (Lietuvos ir Lenkijos) tarpusavio įžado paskelbimo diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 85 p."}
+{:id "konstitucijos-diena" :type :atmintina :day-off false :rule "10-25"
+  :name "Konstitucijos diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 86 p."}
+{:id "teismo-ekspertu-diena" :type :atmintina :day-off false :rule "10-29"
+  :name "Teismo ekspertų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 87 p."}
+{:id "reformacijos-diena" :type :atmintina :day-off false :rule "10-31"
+  :name "Reformacijos diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 88 p."}
+{:id "sv-huberto-medziotoju-globejo-diena" :type :atmintina :day-off false :rule "11-03"
+  :name "Šv. Huberto, medžiotojų globėjo, diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 89 p."}
+{:id "karjeros-specialistu-diena" :type :atmintina :day-off false :rule "11-12"
+  :name "Karjeros specialistų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 90 p."}
+{:id "pasauline-diabeto-diena" :type :atmintina :day-off false :rule "11-14"
+  :name "Pasaulinė diabeto diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 91 p."}
+{:id "mecenatystes-diena" :type :atmintina :day-off false :rule "11-15"
+  :name "Mecenatystės diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 92 p."}
+{:id "tarptautine-tolerancijos-diena-lietuviu-polifoniniu-dainu-sutartiniu" :type :atmintina :day-off false :rule "11-16"
+  :name "Tarptautinė tolerancijos diena, Lietuvių polifoninių dainų – sutartinių diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 93 p."}
+{:id "pasauline-vaiko-teisiu-diena" :type :atmintina :day-off false :rule "11-20"
+  :name "Pasaulinė vaiko teisių diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 94 p."}
+{:id "lietuvos-kariuomenes-diena" :type :atmintina :day-off false :rule "11-23"
+  :name "Lietuvos kariuomenės diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 95 p."}
+{:id "mazosios-lietuvos-prisijungimo-prie-didziosios-lietuvos-akto" :type :atmintina :day-off false :rule "11-30"
+  :name "Mažosios Lietuvos prisijungimo prie Didžiosios Lietuvos akto diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 96 p."}
+{:id "lietuvos-advokaturos-diena-tarptautine-zmoniu-su-negalia" :type :atmintina :day-off false :rule "12-03"
+  :name "Lietuvos advokatūros diena, Tarptautinė žmonių su negalia diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 97 p."}
+{:id "padekos-savanoriams-diena" :type :atmintina :day-off false :rule "12-05"
+  :name "Padėkos savanoriams diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 98 p."}
+{:id "nacionaline-vyno-kulturos-diena" :type :atmintina :day-off false :rule "12-07"
+  :name "Nacionalinė vyno kultūros diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 99 p."}
+{:id "tarptautine-zmogaus-teisiu-diena" :type :atmintina :day-off false :rule "12-10"
+  :name "Tarptautinė žmogaus teisių diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 100 p."}
+{:id "lietuvos-teismu-diena" :type :atmintina :day-off false :rule "12-15"
+  :name "Lietuvos teismų diena" :name-en "" :legal-act "Atmintinų dienų įstatymo 1 str. 2 d. 101 p."}
+{:id "trys-karaliai" :type :tradicine :day-off false :rule "01-06"
+  :name "Trys Karaliai" :name-en "Epiphany (Three Kings' Day)" :legal-act ""}
+{:id "sv-valentino-diena" :type :tradicine :day-off false :rule "02-14"
+  :name "Šv. Valentino diena" :name-en "St. Valentine's Day" :legal-act ""}
+{:id "uzgavenes" :type :tradicine :day-off false :rule "E-47"
+  :name "Užgavėnės" :name-en "Shrove Tuesday (Užgavėnės)" :legal-act ""}
+{:id "pelenu-diena" :type :tradicine :day-off false :rule "E-46"
+  :name "Pelenų diena" :name-en "Ash Wednesday" :legal-act ""}
+{:id "verbu-sekmadienis" :type :tradicine :day-off false :rule "E-7"
+  :name "Verbų sekmadienis" :name-en "Palm Sunday" :legal-act ""}
+{:id "sestines" :type :tradicine :day-off false :rule "E+42"
+  :name "Šeštinės (Kristaus žengimo į dangų šventė)" :name-en "Ascension (celebrated on Sunday in Lithuania)" :legal-act ""}
+{:id "sekmines" :type :tradicine :day-off false :rule "E+49"
+  :name "Sekminės" :name-en "Pentecost" :legal-act ""}
+]

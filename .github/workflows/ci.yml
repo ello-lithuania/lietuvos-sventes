@@ -51,3 +51,41 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: swipl -g run_tests -t halt test/test_lietuvos_sventes.pl
+  haxe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: krdlab/setup-haxe@v1
+        with:
+          haxe-version: 4.3.6
+      - run: haxe -cp src -cp test -main Test --interp
+        working-directory: haxe
+  clojure:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: DeLaGuardo/setup-clojure@12.5
+        with:
+          cli: latest
+      - run: clojure -X:test
+        working-directory: clojure
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install ./python pytest && pytest -q python/tests && lietuvos-sventes 2027
+  chef:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+      - run: ruby chef/lietuvos_sventes/test/test_library.rb && ruby -c chef/lietuvos_sventes/recipes/default.rb && ruby -c chef/lietuvos_sventes/metadata.rb

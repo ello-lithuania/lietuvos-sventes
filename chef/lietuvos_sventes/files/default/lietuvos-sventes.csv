@@ -1,0 +1,125 @@
+id,tipas,nedarbo_diena,taisykle,menuo,diena,pavadinimas,pavadinimas_en,teises_aktas
+naujuju-metu-diena,svente,taip,01-01,1,1,Naujųjų metų diena,New Year's Day,Darbo kodekso 123 str. 1 d. 1 p.
+lietuvos-valstybes-atkurimo-diena,svente,taip,02-16,2,16,Lietuvos valstybės atkūrimo diena,Day of Restoration of the State of Lithuania,Darbo kodekso 123 str. 1 d. 2 p.
+lietuvos-nepriklausomybes-atkurimo-diena,svente,taip,03-11,3,11,Lietuvos nepriklausomybės atkūrimo diena,Day of Restoration of Independence of Lithuania,Darbo kodekso 123 str. 1 d. 3 p.
+velykos,svente,taip,E+0,,,Velykos (pirmoji diena),Easter Sunday,Darbo kodekso 123 str. 1 d. 4 p.
+antroji-velyku-diena,svente,taip,E+1,,,Antroji Velykų diena,Easter Monday,Darbo kodekso 123 str. 1 d. 4 p.
+tarptautine-darbo-diena,svente,taip,05-01,5,1,Tarptautinė darbo diena,International Workers' Day,Darbo kodekso 123 str. 1 d. 5 p.
+motinos-diena,svente,taip,05-SU1,5,,Motinos diena,Mother's Day,Darbo kodekso 123 str. 1 d. 6 p.
+tevo-diena,svente,taip,06-SU1,6,,Tėvo diena,Father's Day,Darbo kodekso 123 str. 1 d. 7 p.
+rasos-ir-joniniu-diena,svente,taip,06-24,6,24,Rasos ir Joninių diena,St. John's Day (Midsummer),Darbo kodekso 123 str. 1 d. 8 p.
+valstybes-ir-tautiskos-giesmes-diena,svente,taip,07-06,7,6,Valstybės (Lietuvos karaliaus Mindaugo karūnavimo) ir Tautiškos giesmės diena,Statehood Day (Coronation of King Mindaugas),Darbo kodekso 123 str. 1 d. 9 p.
+zoline,svente,taip,08-15,8,15,Žolinė (Švč. Mergelės Marijos ėmimo į dangų diena),Assumption Day,Darbo kodekso 123 str. 1 d. 10 p.
+visu-sventuju-diena,svente,taip,11-01,11,1,Visų Šventųjų diena,All Saints' Day,Darbo kodekso 123 str. 1 d. 11 p.
+mirusiuju-atminimo-diena,svente,taip,11-02,11,2,Mirusiųjų atminimo (Vėlinių) diena,All Souls' Day,Darbo kodekso 123 str. 1 d. 12 p.
+kuciu-diena,svente,taip,12-24,12,24,Kūčių diena,Christmas Eve,Darbo kodekso 123 str. 1 d. 13 p.
+kaledos,svente,taip,12-25,12,25,Kalėdos (pirmoji diena),Christmas Day,Darbo kodekso 123 str. 1 d. 14 p.
+antroji-kaledu-diena,svente,taip,12-26,12,26,Antroji Kalėdų diena,Second Day of Christmas,Darbo kodekso 123 str. 1 d. 14 p.
+lietuvos-veliavos-diena,atmintina,ne,01-01,1,1,Lietuvos vėliavos diena,,Atmintinų dienų įstatymo 1 str. 2 d. 1 p.
+pasauline-brailio-rasto-diena,atmintina,ne,01-04,1,4,Pasaulinė Brailio rašto diena,,Atmintinų dienų įstatymo 1 str. 2 d. 2 p.
+laisves-gyneju-diena,atmintina,ne,01-13,1,13,Laisvės gynėjų diena,,Atmintinų dienų įstatymo 1 str. 2 d. 3 p.
+klaipedos-krasto-diena,atmintina,ne,01-15,1,15,Klaipėdos krašto diena,,Atmintinų dienų įstatymo 1 str. 2 d. 4 p.
+1863-1864-m-sukilimo-pries-okupacine-rusijos,atmintina,ne,01-22,1,22,1863–1864 m. sukilimo prieš okupacinę Rusijos imperijos valdžią pradžios diena,,Atmintinų dienų įstatymo 1 str. 2 d. 5 p.
+vilniaus-pagarsinimo-diena-lietuvos-samarieciu-bendrijos-diena,atmintina,ne,01-25,1,25,"Vilniaus pagarsinimo diena, Lietuvos samariečių bendrijos diena",,Atmintinų dienų įstatymo 1 str. 2 d. 6 p.
+baltijos-saliu-energetines-nepriklausomybes-diena,atmintina,ne,02-09,2,9,Baltijos šalių energetinės nepriklausomybės diena,,Atmintinų dienų įstatymo 1 str. 2 d. 7 p.
+pasauline-ligoniu-diena-bausmiu-vykdymo-sistemos-pareigunu,atmintina,ne,02-11,2,11,"Pasaulinė ligonių diena, Bausmių vykdymo sistemos pareigūnų diena",,Atmintinų dienų įstatymo 1 str. 2 d. 8 p.
+nacionaline-emancipacijos-diena,atmintina,ne,02-17,2,17,Nacionalinė emancipacijos diena,,Atmintinų dienų įstatymo 1 str. 2 d. 9 p.
+pasauline-nevyriausybiniu-organizaciju-diena,atmintina,ne,02-27,2,27,Pasaulinė nevyriausybinių organizacijų diena,,Atmintinų dienų įstatymo 1 str. 2 d. 10 p.
+tarptautine-zmoniu-su-negalia-vezimelio-diena,atmintina,ne,03-01,3,1,Tarptautinė žmonių su negalia vežimėlio diena,,Atmintinų dienų įstatymo 1 str. 2 d. 11 p.
+lietuvos-globejo-sv-kazimiero-diena,atmintina,ne,03-04,3,4,Lietuvos globėjo šv. Kazimiero diena,,Atmintinų dienų įstatymo 1 str. 2 d. 12 p.
+tarptautine-moteru-solidarumo-diena,atmintina,ne,03-08,3,8,Tarptautinė moterų solidarumo diena,,Atmintinų dienų įstatymo 1 str. 2 d. 13 p.
+lietuvos-vardo-diena,atmintina,ne,03-09,3,9,Lietuvos vardo diena,,Atmintinų dienų įstatymo 1 str. 2 d. 14 p.
+europos-kovos-su-smurtu-pries-gydytojus-ir,atmintina,ne,03-12,3,12,Europos kovos su smurtu prieš gydytojus ir asmens sveikatos priežiūros specialistus diena,,Atmintinų dienų įstatymo 1 str. 2 d. 15 p.
+lietuvos-zydu-gelbetoju-diena-pasauline-vartotoju-teisiu,atmintina,ne,03-15,3,15,"Lietuvos žydų gelbėtojų diena, Pasaulinė vartotojų teisių diena",,Atmintinų dienų įstatymo 1 str. 2 d. 16 p.
+zemes-diena,atmintina,ne,03-20,3,20,Žemės diena,,Atmintinų dienų įstatymo 1 str. 2 d. 17 p.
+socialinio-draudimo-diena,atmintina,ne,03-23,3,23,Socialinio draudimo diena,,Atmintinų dienų įstatymo 1 str. 2 d. 18 p.
+tarptautine-teatro-diena,atmintina,ne,03-27,3,27,Tarptautinė teatro diena,,Atmintinų dienų įstatymo 1 str. 2 d. 19 p.
+lietuvos-istojimo-i-nato-diena,atmintina,ne,03-29,3,29,Lietuvos įstojimo į NATO diena,,Atmintinų dienų įstatymo 1 str. 2 d. 20 p.
+prokuraturos-diena,atmintina,ne,03-30,3,30,Prokuratūros diena,,Atmintinų dienų įstatymo 1 str. 2 d. 21 p.
+pasauline-autizmo-supratimo-diena,atmintina,ne,04-02,4,2,Pasaulinė autizmo supratimo diena,,Atmintinų dienų įstatymo 1 str. 2 d. 22 p.
+saugaus-eismo-diena,atmintina,ne,04-06,4,6,Saugaus eismo diena,,Atmintinų dienų įstatymo 1 str. 2 d. 23 p.
+pasauline-sveikatos-diena,atmintina,ne,04-07,4,7,Pasaulinė sveikatos diena,,Atmintinų dienų įstatymo 1 str. 2 d. 24 p.
+pasauline-meno-diena,atmintina,ne,04-15,4,15,Pasaulinė meno diena,,Atmintinų dienų įstatymo 1 str. 2 d. 25 p.
+lietuvos-energetiku-diena,atmintina,ne,04-17,4,17,Lietuvos energetikų diena,,Atmintinų dienų įstatymo 1 str. 2 d. 26 p.
+pasauline-intelektines-nuosavybes-diena,atmintina,ne,04-26,4,26,Pasaulinė intelektinės nuosavybės diena,,Atmintinų dienų įstatymo 1 str. 2 d. 27 p.
+medicinos-darbuotoju-diena,atmintina,ne,04-27,4,27,Medicinos darbuotojų diena,,Atmintinų dienų įstatymo 1 str. 2 d. 28 p.
+pasauline-darbuotoju-saugos-ir-sveikatos-diena,atmintina,ne,04-28,4,28,Pasaulinė darbuotojų saugos ir sveikatos diena,,Atmintinų dienų įstatymo 1 str. 2 d. 29 p.
+tarptautine-veterinarijos-diena,atmintina,ne,04-SAL,4,,Tarptautinė veterinarijos diena,,Atmintinų dienų įstatymo 1 str. 2 d. 30 p.
+pasauline-gyvybes-diena-geologu-diena,atmintina,ne,04-SUL,4,,"Pasaulinė gyvybės diena, Geologų diena",,Atmintinų dienų įstatymo 1 str. 2 d. 31 p.
+lietuvos-istojimo-i-europos-sajunga-diena,atmintina,ne,05-01,5,1,Lietuvos įstojimo į Europos Sąjungą diena,,Atmintinų dienų įstatymo 1 str. 2 d. 32 p.
+pasauline-mamu-psichikos-sveikatos-diena,atmintina,ne,05-WE1,5,,Pasaulinė mamų psichikos sveikatos diena,,Atmintinų dienų įstatymo 1 str. 2 d. 33 p.
+1791-m-pirmosios-rasytines-konstitucijos-europoje-diena,atmintina,ne,05-03,5,3,1791 m. pirmosios rašytinės Konstitucijos Europoje diena,,Atmintinų dienų įstatymo 1 str. 2 d. 34 p.
+ugniagesiu-globejo-sv-florijono-diena,atmintina,ne,05-04,5,4,Ugniagesių globėjo šv. Florijono diena,,Atmintinų dienų įstatymo 1 str. 2 d. 35 p.
+europos-zmoniu-su-negalia-savarankisko-gyvenimo-diena,atmintina,ne,05-05,5,5,Europos žmonių su negalia savarankiško gyvenimo diena,,Atmintinų dienų įstatymo 1 str. 2 d. 36 p.
+spaudos-atgavimo-kalbos-ir-knygos-diena,atmintina,ne,05-07,5,7,"Spaudos atgavimo, kalbos ir knygos diena",,Atmintinų dienų įstatymo 1 str. 2 d. 37 p.
+antrojo-pasaulinio-karo-auku-atminimo-diena,atmintina,ne,05-08,5,8,Antrojo pasaulinio karo aukų atminimo diena,,Atmintinų dienų įstatymo 1 str. 2 d. 38 p.
+europos-diena,atmintina,ne,05-09,5,9,Europos diena,,Atmintinų dienų įstatymo 1 str. 2 d. 39 p.
+pagarbos-mokesciu-moketojams-diena,atmintina,ne,05-11,5,11,Pagarbos mokesčių mokėtojams diena,,Atmintinų dienų įstatymo 1 str. 2 d. 40 p.
+pilietinio-pasipriesinimo-diena-jaunimo-darbuotoju-diena,atmintina,ne,05-14,5,14,"Pilietinio pasipriešinimo diena, Jaunimo darbuotojų diena",,Atmintinų dienų įstatymo 1 str. 2 d. 41 p.
+steigiamojo-seimo-susirinkimo-diena-respublikos-diena-tarptautine,atmintina,ne,05-15,5,15,"Steigiamojo Seimo susirinkimo diena, Respublikos diena, Tarptautinė šeimos diena",,Atmintinų dienų įstatymo 1 str. 2 d. 42 p.
+pasauline-informacines-visuomenes-diena,atmintina,ne,05-17,5,17,Pasaulinė informacinės visuomenės diena,,Atmintinų dienų įstatymo 1 str. 2 d. 43 p.
+lietuvos-tautiniu-bendriju-diena,atmintina,ne,05-21,5,21,Lietuvos tautinių bendrijų diena,,Atmintinų dienų įstatymo 1 str. 2 d. 44 p.
+vaiko-diena,atmintina,ne,05-FR3,5,,Vaiko diena,,Atmintinų dienų įstatymo 1 str. 2 d. 45 p.
+partizanu-pagerbimo-kariuomenes-ir-visuomenes-vienybes-diena,atmintina,ne,05-SU3,5,,"Partizanų pagerbimo, kariuomenės ir visuomenės vienybės diena",,Atmintinų dienų įstatymo 1 str. 2 d. 46 p.
+tarptautine-dingusiu-vaiku-diena,atmintina,ne,05-25,5,25,Tarptautinė dingusių vaikų diena,,Atmintinų dienų įstatymo 1 str. 2 d. 47 p.
+sajudzio-diena,atmintina,ne,06-03,6,3,Sąjūdžio diena,,Atmintinų dienų įstatymo 1 str. 2 d. 48 p.
+lietuvos-oreiviu-diena,atmintina,ne,06-11,6,11,Lietuvos oreivių diena,,Atmintinų dienų įstatymo 1 str. 2 d. 49 p.
+gedulo-ir-vilties-diena-palaimintojo-arkivyskupo-teofiliaus,atmintina,ne,06-14,6,14,"Gedulo ir vilties diena, Palaimintojo arkivyskupo Teofiliaus Matulionio diena, Pasaulinė kraujo donorų diena",,Atmintinų dienų įstatymo 1 str. 2 d. 50 p.
+okupacijos-ir-genocido-diena,atmintina,ne,06-15,6,15,Okupacijos ir genocido diena,,Atmintinų dienų įstatymo 1 str. 2 d. 51 p.
+birzelio-sukilimo-diena-tarptautine-valstybes-tarnautoju-diena,atmintina,ne,06-23,6,23,"Birželio sukilimo diena, Tarptautinė valstybės tarnautojų diena",,Atmintinų dienų įstatymo 1 str. 2 d. 52 p.
+giminiu-diena,atmintina,ne,07-SA1,7,,Giminių diena,,Atmintinų dienų įstatymo 1 str. 2 d. 53 p.
+globeju-diena,atmintina,ne,07-SU1,7,,Globėjų diena,,Atmintinų dienų įstatymo 1 str. 2 d. 54 p.
+durbes-musio-diena,atmintina,ne,07-13,7,13,Durbės mūšio diena,,Atmintinų dienų įstatymo 1 str. 2 d. 55 p.
+zalgirio-musio-diena,atmintina,ne,07-15,7,15,Žalgirio mūšio diena,,Atmintinų dienų įstatymo 1 str. 2 d. 56 p.
+agronomu-diena,atmintina,ne,07-16,7,16,Agronomų diena,,Atmintinų dienų įstatymo 1 str. 2 d. 57 p.
+pasaulio-lietuviu-vienybes-diena,atmintina,ne,07-17,7,17,Pasaulio lietuvių vienybės diena,,Atmintinų dienų įstatymo 1 str. 2 d. 58 p.
+juros-diena-zveju-diena,atmintina,ne,07-SUL,7,,"Jūros diena, Žvejų diena",,Atmintinų dienų įstatymo 1 str. 2 d. 59 p.
+medininku-zudyniu-diena,atmintina,ne,07-31,7,31,Medininkų žudynių diena,,Atmintinų dienų įstatymo 1 str. 2 d. 60 p.
+romu-genocido-atminimo-diena,atmintina,ne,08-02,8,2,Romų genocido atminimo diena,,Atmintinų dienų įstatymo 1 str. 2 d. 61 p.
+bitininku-diena,atmintina,ne,08-SA1,8,,Bitininkų diena,,Atmintinų dienų įstatymo 1 str. 2 d. 62 p.
+lituanistines-mokyklos-diena,atmintina,ne,08-10,8,10,Lituanistinės mokyklos diena,,Atmintinų dienų įstatymo 1 str. 2 d. 63 p.
+tarptautine-jaunimo-diena,atmintina,ne,08-12,8,12,Tarptautinė jaunimo diena,,Atmintinų dienų įstatymo 1 str. 2 d. 64 p.
+europos-diena-stalinizmo-ir-nacizmo-aukoms-atminti,atmintina,ne,08-23,8,23,"Europos diena stalinizmo ir nacizmo aukoms atminti, Baltijos kelio diena",,Atmintinų dienų įstatymo 1 str. 2 d. 65 p.
+laisves-diena,atmintina,ne,08-31,8,31,Laisvės diena,,Atmintinų dienų įstatymo 1 str. 2 d. 66 p.
+mokslo-ir-ziniu-diena,atmintina,ne,09-01,9,1,Mokslo ir žinių diena,,Atmintinų dienų įstatymo 1 str. 2 d. 67 p.
+seneliu-diena,atmintina,ne,09-SU1,9,,Senelių diena,,Atmintinų dienų įstatymo 1 str. 2 d. 68 p.
+siline-vytauto-didziojo-karunavimo-diena-padekos-uz,atmintina,ne,09-08,9,8,"Šilinė (Švč. Mergelės Marijos gimimo diena), Vytauto Didžiojo karūnavimo diena, Padėkos už Lietuvos nepriklausomybės ir laisvės apgynimą diena",,Atmintinų dienų įstatymo 1 str. 2 d. 69 p.
+vilko-vaiku-atminimo-diena,atmintina,ne,09-14,9,14,Vilko vaikų atminimo diena,,Atmintinų dienų įstatymo 1 str. 2 d. 70 p.
+statybininku-diena,atmintina,ne,09-SA2,9,,Statybininkų diena,,Atmintinų dienų įstatymo 1 str. 2 d. 71 p.
+miskininku-diena,atmintina,ne,09-SA3,9,,Miškininkų diena,,Atmintinų dienų įstatymo 1 str. 2 d. 72 p.
+baltu-vienybes-diena-kulturos-diena,atmintina,ne,09-22,9,22,"Baltų vienybės diena, Kultūros diena",,Atmintinų dienų įstatymo 1 str. 2 d. 73 p.
+lietuvos-zydu-genocido-atminimo-diena-tarptautine-gestu,atmintina,ne,09-23,9,23,"Lietuvos žydų genocido atminimo diena, Tarptautinė gestų kalbų diena, Ekologijos diena",,Atmintinų dienų įstatymo 1 str. 2 d. 74 p.
+lietuvos-socialiniu-darbuotoju-diena,atmintina,ne,09-27,9,27,Lietuvos socialinių darbuotojų diena,,Atmintinų dienų įstatymo 1 str. 2 d. 75 p.
+tuskulenu-auku-atminimo-diena,atmintina,ne,09-28,9,28,Tuskulėnų aukų atminimo diena,,Atmintinų dienų įstatymo 1 str. 2 d. 76 p.
+tarptautine-pagyvenusiu-zmoniu-diena-besimokanciu-senjoru-diena,atmintina,ne,10-01,10,1,"Tarptautinė pagyvenusių žmonių diena, Besimokančių senjorų diena",,Atmintinų dienų įstatymo 1 str. 2 d. 77 p.
+pasauline-gyvunijos-diena-sv-pranciskaus-asyziecio-gyvunu,atmintina,ne,10-04,10,4,"Pasaulinė gyvūnijos diena, Šv. Pranciškaus Asyžiečio, gyvūnų globėjo, diena",,Atmintinų dienų įstatymo 1 str. 2 d. 78 p.
+kuno-kulturos-ir-sporto-diena,atmintina,ne,10-SA1,10,,Kūno kultūros ir sporto diena,,Atmintinų dienų įstatymo 1 str. 2 d. 79 p.
+tarptautine-mokytoju-diena,atmintina,ne,10-05,10,5,Tarptautinė mokytojų diena,,Atmintinų dienų įstatymo 1 str. 2 d. 80 p.
+vietos-savivaldos-diena-pasauline-psichikos-sveikatos-diena,atmintina,ne,10-10,10,10,"Vietos savivaldos diena, Pasaulinė psichikos sveikatos diena",,Atmintinų dienų įstatymo 1 str. 2 d. 81 p.
+derliaus-diena,atmintina,ne,10-SA2,10,,Derliaus diena,,Atmintinų dienų įstatymo 1 str. 2 d. 82 p.
+pasauline-baltosios-lazdeles-diena,atmintina,ne,10-15,10,15,Pasaulinė baltosios lazdelės diena,,Atmintinų dienų įstatymo 1 str. 2 d. 83 p.
+mazosios-lietuvos-gyventoju-genocido-diena,atmintina,ne,10-16,10,16,Mažosios Lietuvos gyventojų genocido diena,,Atmintinų dienų įstatymo 1 str. 2 d. 84 p.
+1791-m-abieju-tautu-tarpusavio-izado-paskelbimo,atmintina,ne,10-20,10,20,1791 m. Abiejų Tautų (Lietuvos ir Lenkijos) tarpusavio įžado paskelbimo diena,,Atmintinų dienų įstatymo 1 str. 2 d. 85 p.
+konstitucijos-diena,atmintina,ne,10-25,10,25,Konstitucijos diena,,Atmintinų dienų įstatymo 1 str. 2 d. 86 p.
+teismo-ekspertu-diena,atmintina,ne,10-29,10,29,Teismo ekspertų diena,,Atmintinų dienų įstatymo 1 str. 2 d. 87 p.
+reformacijos-diena,atmintina,ne,10-31,10,31,Reformacijos diena,,Atmintinų dienų įstatymo 1 str. 2 d. 88 p.
+sv-huberto-medziotoju-globejo-diena,atmintina,ne,11-03,11,3,"Šv. Huberto, medžiotojų globėjo, diena",,Atmintinų dienų įstatymo 1 str. 2 d. 89 p.
+karjeros-specialistu-diena,atmintina,ne,11-12,11,12,Karjeros specialistų diena,,Atmintinų dienų įstatymo 1 str. 2 d. 90 p.
+pasauline-diabeto-diena,atmintina,ne,11-14,11,14,Pasaulinė diabeto diena,,Atmintinų dienų įstatymo 1 str. 2 d. 91 p.
+mecenatystes-diena,atmintina,ne,11-15,11,15,Mecenatystės diena,,Atmintinų dienų įstatymo 1 str. 2 d. 92 p.
+tarptautine-tolerancijos-diena-lietuviu-polifoniniu-dainu-sutartiniu,atmintina,ne,11-16,11,16,"Tarptautinė tolerancijos diena, Lietuvių polifoninių dainų – sutartinių diena",,Atmintinų dienų įstatymo 1 str. 2 d. 93 p.
+pasauline-vaiko-teisiu-diena,atmintina,ne,11-20,11,20,Pasaulinė vaiko teisių diena,,Atmintinų dienų įstatymo 1 str. 2 d. 94 p.
+lietuvos-kariuomenes-diena,atmintina,ne,11-23,11,23,Lietuvos kariuomenės diena,,Atmintinų dienų įstatymo 1 str. 2 d. 95 p.
+mazosios-lietuvos-prisijungimo-prie-didziosios-lietuvos-akto,atmintina,ne,11-30,11,30,Mažosios Lietuvos prisijungimo prie Didžiosios Lietuvos akto diena,,Atmintinų dienų įstatymo 1 str. 2 d. 96 p.
+lietuvos-advokaturos-diena-tarptautine-zmoniu-su-negalia,atmintina,ne,12-03,12,3,"Lietuvos advokatūros diena, Tarptautinė žmonių su negalia diena",,Atmintinų dienų įstatymo 1 str. 2 d. 97 p.
+padekos-savanoriams-diena,atmintina,ne,12-05,12,5,Padėkos savanoriams diena,,Atmintinų dienų įstatymo 1 str. 2 d. 98 p.
+nacionaline-vyno-kulturos-diena,atmintina,ne,12-07,12,7,Nacionalinė vyno kultūros diena,,Atmintinų dienų įstatymo 1 str. 2 d. 99 p.
+tarptautine-zmogaus-teisiu-diena,atmintina,ne,12-10,12,10,Tarptautinė žmogaus teisių diena,,Atmintinų dienų įstatymo 1 str. 2 d. 100 p.
+lietuvos-teismu-diena,atmintina,ne,12-15,12,15,Lietuvos teismų diena,,Atmintinų dienų įstatymo 1 str. 2 d. 101 p.
+trys-karaliai,tradicine,ne,01-06,1,6,Trys Karaliai,Epiphany (Three Kings' Day),
+sv-valentino-diena,tradicine,ne,02-14,2,14,Šv. Valentino diena,St. Valentine's Day,
+uzgavenes,tradicine,ne,E-47,,,Užgavėnės,Shrove Tuesday (Užgavėnės),
+pelenu-diena,tradicine,ne,E-46,,,Pelenų diena,Ash Wednesday,
+verbu-sekmadienis,tradicine,ne,E-7,,,Verbų sekmadienis,Palm Sunday,
+sestines,tradicine,ne,E+42,,,Šeštinės (Kristaus žengimo į dangų šventė),Ascension (celebrated on Sunday in Lithuania),
+sekmines,tradicine,ne,E+49,,,Sekminės,Pentecost,

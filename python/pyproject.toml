@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lietuvos-sventes"
+version = "1.0.0"
+description = "Lithuanian public holidays (nedarbo dienos), memorial days and moveable feasts: dates for any year, working day checks"
+readme = "README.md"
+license = "MIT AND CC-BY-SA-4.0"
+license-files = ["LICENSE", "DATA_LICENSE"]
+requires-python = ">=3.9"
+authors = [{name = "Dovanos su vardu", email = "labas@dovanasuvardu.lt"}]
+keywords = ["lithuania", "holidays", "calendar", "working days"]
+
+[project.urls]
+Homepage = "https://dovanasuvardu.lt/lietuvos-sventes/"
+Source = "https://github.com/ello-lithuania/lietuvos-sventes"
+
+[project.scripts]
+lietuvos-sventes = "lietuvos_sventes.cli:main"
+
+[tool.setuptools.package-data]
+lietuvos_sventes = ["lietuvos-sventes.json"]

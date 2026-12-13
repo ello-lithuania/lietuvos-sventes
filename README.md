@@ -58,6 +58,10 @@ All libraries embed the same data and offer the same functions: the list of days
 | Java | `io.github.ello-lithuania:lietuvos-sventes` (Maven Central) | [java/](java/) |
 | D | [`lietuvos-sventes`](https://code.dlang.org/packages/lietuvos-sventes) (dub) | [d/](d/) |
 | Prolog | `lietuvos_sventes` (SWI-Prolog pack) | [prolog/](prolog/) |
+| Haxe | [`lietuvos-sventes`](https://lib.haxe.org/p/lietuvos-sventes/) (haxelib) | [haxe/](haxe/) |
+| Clojure | `net.clojars.ellolt/lietuvos-sventes` (Clojars) | [clojure/](clojure/) |
+| Python | [`lietuvos-sventes`](https://anaconda.org/ellolt/lietuvos-sventes) (conda, channel ellolt) | [python/](python/) |
+| Chef | `lietuvos_sventes` cookbook (Chef Supermarket) | [chef/](chef/lietuvos_sventes/) |
 
 ```go
 for _, h := range sventes.Holidays(2027) {
