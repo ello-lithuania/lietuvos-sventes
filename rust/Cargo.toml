@@ -1,0 +1,20 @@
+[package]
+name = "lietuvos-sventes"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.65"
+description = "Lithuanian public holidays (nedarbo dienos), memorial days and moveable feasts: dates for any year, working day checks. No dependencies."
+homepage = "https://dovanasuvardu.lt/lietuvos-sventes/"
+repository = "https://github.com/ello-lithuania/lietuvos-sventes"
+documentation = "https://docs.rs/lietuvos-sventes"
+license = "MIT AND CC-BY-SA-4.0"
+readme = "README.md"
+keywords = ["lithuania", "holidays", "calendar", "working-days", "lithuanian"]
+categories = ["date-and-time", "localization"]
+authors = ["Dovanos su vardu <labas@dovanasuvardu.lt>"]
+include = ["src/**/*.rs", "Cargo.toml", "README.md", "LICENSE", "DATA_LICENSE"]
+
+[lib]
+name = "lietuvos_sventes"
+
+[dependencies]

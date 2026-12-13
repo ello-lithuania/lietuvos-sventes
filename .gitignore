@@ -1,0 +1,8 @@
+rust/target/
+rust/Cargo.lock
+java/target/
+.dub/
+*.a
+*.lib
+dist/
+lietuvos-sventes-test-*

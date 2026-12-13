@@ -1,0 +1,35 @@
+name: SWI-Prolog pack
+# On a version tag: a release with lietuvos_sventes-X.Y.Z.zip (the pack archive must be named after the pack,
+# not after the repository) and registration with the SWI-Prolog pack server.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pack archive and GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(sed -n "s/^version('\(.*\)')\./\1/p" pack.pl)
+          mkdir -p "dist/lietuvos_sventes-$V"
+          cp -r pack.pl prolog README.md LICENSE DATA_LICENSE "dist/lietuvos_sventes-$V/"
+          (cd dist && zip -r "lietuvos_sventes-$V.zip" "lietuvos_sventes-$V")
+          gh release view "v$V" >/dev/null 2>&1 || gh release create "v$V" --title "v$V" --notes "Lithuanian public holidays and memorial days $V"
+          gh release upload "v$V" "dist/lietuvos_sventes-$V.zip" --clobber
+          echo "V=$V" >> "$GITHUB_ENV"
+  publish:
+    needs: release
+    runs-on: ubuntu-latest
+    container: swipl:latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Register the release with the SWI-Prolog pack server
+        run: |
+          V=$(sed -n "s/^version('\(.*\)')\./\1/p" pack.pl)
+          swipl -g "pack_publish('https://github.com/ello-lithuania/lietuvos-sventes/releases/download/v$V/lietuvos_sventes-$V.zip', [interactive(false)])" -t halt

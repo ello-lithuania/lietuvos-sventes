@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "Lietuvos šventės ir atmintinos dienos – Lithuanian public holidays and memorial days"
+type: dataset
+authors:
+  - name: "Dovanos su vardu"
+    website: "https://dovanasuvardu.lt/"
+version: "1.0.0"
+date-released: "2026-12-13"
+url: "https://dovanasuvardu.lt/lietuvos-sventes/"
+repository-code: "https://github.com/ello-lithuania/lietuvos-sventes"
+license: CC-BY-SA-4.0
+keywords: [lithuania, holidays, public holidays, memorial days, calendar, open data]
