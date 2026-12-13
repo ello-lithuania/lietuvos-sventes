@@ -15,7 +15,8 @@ Public holidays (švenčių / nedarbo dienos), memorial days (atmintinos dienos)
 traditional moveable feasts of Lithuania with their dates for any year.
 The list with the dates for the coming years is published (in Lithuanian) at
 https://dovanasuvardu.lt/lietuvos-sventes/; the same data as CSV and JSON (CC BY-SA 4.0) at
-https://dovanasuvardu.lt/duomenys/lietuvos-sventes.csv.
+https://dovanasuvardu.lt/duomenys/lietuvos-sventes.csv and
+https://dovanasuvardu.lt/duomenys/lietuvos-sventes.json
 
 Type is svente (public holiday), atmintina (memorial day) or tradicine.
 Rule is 'MM-DD', 'E+N' / 'E-N' (days from Easter) or 'MM-XXn' (n-th weekday, L - last).
